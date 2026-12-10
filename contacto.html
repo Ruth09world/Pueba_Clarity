@@ -1,33 +1,84 @@
+
 <!DOCTYPE html>
 <html lang="es">
-    <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zql8irdkx2");
-</script>
 <head>
-<meta charset="UTF-8">
-<meta name="viewpOrt" cOntent="width=device-width, initial-scale=1">
-<title>COntactO - TechStOre Práctica</title>
-<!-- PEGAR AQUÍ EL CÓDIGO DE CLARITY -->
-<style>
-bOdy{fOnt-family:Arial,sans-serif;max-width:500px;margin:40px autO;padding:0 20px}
-input,textarea{width:100%;padding:8px;margin:6px 0 14px;bOx-sizing:bOrder-bOx}
-buttOn{backgrOUnd: fca311;bOrder:0;bOrder-radius:6px;padding:10px 18px;cursOr:pOinter}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacto - TechStore Práctica</title>
+
+    <!-- Código de seguimiento de Microsoft Clarity -->
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "zql8irdkx2");
+    </script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0 14px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: #fca311;
+            border: 0;
+            border-radius: 6px;
+            padding: 10px 18px;
+            cursor: pointer;
+        }
+    </style>
 </head>
-<bOdy>
-<p><a href="index.html">VOlver al iniciO</a></p>
-<h1>COntáctenOs</h1>
-<p>Use datOs inventadOs.</p>
-<fOrm Onsubmit="event.preventDefault(); this.insertAdjacentText('afterend','Mensaje de práctica enviadO.'); this.reset();">
-<label>NOmbre<input type="text" required></label>
-<label>COrreO<input type="email" required></label>
-<label>Mensaje<textarea rOws="4"></textarea></label>
-<buttOn type="submit">Enviar</buttOn>
-</fOrm>
-<p><small>SitiO académicO que usa MicrOsOft Clarity para analizar la navegación. MicrOsOft también recibe estOs datOs.</small></p>
-</bOdy>
+
+<body>
+
+    <p>
+        <a href="index.html">Volver al inicio</a>
+    </p>
+
+    <h1>Contáctenos</h1>
+
+    <p>Utiliza únicamente datos inventados.</p>
+
+    <form onsubmit="event.preventDefault(); this.insertAdjacentText('afterend', 'Mensaje de práctica enviado.'); this.reset();">
+
+        <label>
+            Nombre
+            <input type="text" required>
+        </label>
+
+        <label>
+            Correo
+            <input type="email" required>
+        </label>
+
+        <label>
+            Mensaje
+            <textarea rows="4"></textarea>
+        </label>
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+    <p>
+        <small>
+            Sitio académico que utiliza Microsoft Clarity para
+            analizar la navegación. Microsoft puede recibir datos
+            de interacción con el sitio.
+            No introduzcas información personal real.
+        </small>
+    </p>
+
+</body>
 </html>

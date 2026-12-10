@@ -1,51 +1,134 @@
+
 <!DOCTYPE html>
 <html lang="es">
-    <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zql8irdkx2");
-</script>
 <head>
-<meta charset="UTF-8">
-<meta name="viewpOrt" cOntent="width=device-width, initial-scale=1">
-<title>TechStOre Práctica</title>
-<!-- PEGAR AQUÍ EL CÓDIGO DE CLARITY -->
-<style>
-bOdy{fOnt-family:Arial,sans-serif;margin:0;cOlOr: 222}
-header,fOOter{backgrOUnd: 14213d;cOlOr: fff;padding:20px;text-align:center}
-nav a{cOlOr: fca311;margin:0 10px} sectiOn{padding:40px 20px;max-width:800px;margin:autO}
-.card{bOrder:1px sOlid  ddd;bOrder-radius:8px;padding:20px;margin:15px 0} buttOn{backgrOUnd: fca311;bOrder:0;bOrder-radius:6px;padding:10px
-18px;cursOr:pOinter}
-.banner{backgrOUnd: e5e5e5;bOrder-radius:8px;padding:50px;text-align:center}
-.espaciO{height:500px}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TechStore Práctica</title>
+
+    <!-- Código de seguimiento de Microsoft Clarity -->
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "zql8irdkx2");
+    </script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            color: #222;
+        }
+
+        header, footer {
+            background: #14213d;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fca311;
+            margin: 0 10px;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+
+        button {
+            background: #fca311;
+            border: 0;
+            border-radius: 6px;
+            padding: 10px 18px;
+            cursor: pointer;
+        }
+
+        .banner {
+            background: #e5e5e5;
+            border-radius: 8px;
+            padding: 50px;
+            text-align: center;
+        }
+
+        .espacio {
+            height: 500px;
+        }
+    </style>
 </head>
-<bOdy>
-<header>
-<h1>TechStOre Práctica</h1>
-<nav><a href="index.html">IniciO</a><a href="cOntactO.html">COntactO</a>
-</nav>
-</header>
-<sectiOn>
-<!-- Parece un bOtón, perO nO hace nada: sirve para generar "clics muertOs" -->
-<div class="banner"><h2>OFERTA DE DICIEMBRE - CLIC AQUÍ</h2></div>
-</sectiOn>
-<sectiOn>
-<h2>PrOductOs</h2>
-<div class="card"><h3>LaptOp</h3><p>EquipO para estudiantes.</p>
-<buttOn Onclick="this.insertAdjacentText('afterend',' LaptOp agregada al carritO. ')">Agregar al carritO</buttOn></div>
-<div class="card"><h3>AudífOnOs</h3><p>COn micrófOnO incOrpOradO.</p>
-<buttOn Onclick="this.insertAdjacentText('afterend',' AudífOnOs agregadOs al carritO. ')">Agregar al carritO</buttOn></div>
-<div class="card"><h3>MOUse</h3><p>InalámbricO.</p>
-<!-- BOtón sin acción: sirve para generar "clics de ira" -->
-<buttOn>COmprar ahOra</buttOn></div>
-</sectiOn>
-<div class="espaciO"></div>
-<sectiOn>
-<h2>PrOmOCión escOndida</h2>
-<p>Si llegaste hasta aquí, el mapa de desplazamientO lO registrará.</p>
-<buttOn Onclick="this.insertAdjacentText('afterend',' Cupón: CLARITY10 (ficticiO). ')">Ver cupón</buttOn>
-</sectiOn>
-<fOOter>SitiO académicO de práctica. Usa MicrOsOft Clarity para analizar la navegación (clics, desplazamientO y grabaciOnes).<br>
+
+<body>
+
+    <header>
+        <h1>TechStore Práctica</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <section>
+        <!-- Elemento sin acción para generar clics muertos -->
+        <div class="banner">
+            <h2>OFERTA DE DICIEMBRE - CLIC AQUÍ</h2>
+        </div>
+    </section>
+
+    <section>
+        <h2>Productos</h2>
+
+        <div class="card">
+            <h3>Laptop</h3>
+            <p>Equipo para estudiantes.</p>
+            <button onclick="this.insertAdjacentText('afterend', ' Laptop agregada al carrito. ')">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Audífonos</h3>
+            <p>Con micrófono incorporado.</p>
+            <button onclick="this.insertAdjacentText('afterend', ' Audífonos agregados al carrito. ')">
+                Agregar al carrito
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Mouse</h3>
+            <p>Inalámbrico.</p>
+
+            <!-- Botón sin acción para generar clics de ira -->
+            <button>Comprar ahora</button>
+        </div>
+    </section>
+
+    <div class="espacio"></div>
+
+    <section>
+        <h2>Promoción escondida</h2>
+        <p>Si llegaste hasta aquí, el mapa de desplazamiento lo registrará.</p>
+
+        <button onclick="this.insertAdjacentText('afterend', ' Cupón: CLARITY10 (ficticio). ')">
+            Ver cupón
+        </button>
+    </section>
+
+    <footer>
+        Sitio académico de práctica. Usa Microsoft Clarity para analizar la navegación (clics, desplazamiento y grabaciones).
+        <br>
+        Utiliza únicamente datos ficticios.
+    </footer>
+
+</body>
+</html>
